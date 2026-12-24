@@ -1,0 +1,91 @@
+wtp,strategy,proportion,on_frontier
+5000,Allopurinol-febuxostat sequential therapy dose-escalation,0.00020000000000000001,FALSE
+5000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+5000,Allopurinol only dose-escalation,0.99980000000000002,TRUE
+10000,Allopurinol-febuxostat sequential therapy dose-escalation,0.0011999999999999999,FALSE
+10000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+10000,Allopurinol only dose-escalation,0.99880000000000002,TRUE
+15000,Allopurinol-febuxostat sequential therapy dose-escalation,0.0027000000000000001,FALSE
+15000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+15000,Allopurinol only dose-escalation,0.99729999999999996,TRUE
+20000,Allopurinol-febuxostat sequential therapy dose-escalation,0.01,FALSE
+20000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+20000,Allopurinol only dose-escalation,0.98999999999999999,TRUE
+25000,Allopurinol-febuxostat sequential therapy dose-escalation,0.029399999999999999,FALSE
+25000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+25000,Allopurinol only dose-escalation,0.97060000000000002,TRUE
+30000,Allopurinol-febuxostat sequential therapy dose-escalation,0.063399999999999998,FALSE
+30000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+30000,Allopurinol only dose-escalation,0.93659999999999999,TRUE
+35000,Allopurinol-febuxostat sequential therapy dose-escalation,0.1179,FALSE
+35000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+35000,Allopurinol only dose-escalation,0.8821,TRUE
+40000,Allopurinol-febuxostat sequential therapy dose-escalation,0.182,FALSE
+40000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+40000,Allopurinol only dose-escalation,0.81799999999999995,TRUE
+45000,Allopurinol-febuxostat sequential therapy dose-escalation,0.25659999999999999,FALSE
+45000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+45000,Allopurinol only dose-escalation,0.74339999999999995,TRUE
+50000,Allopurinol-febuxostat sequential therapy dose-escalation,0.33639999999999998,FALSE
+50000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+50000,Allopurinol only dose-escalation,0.66359999999999997,TRUE
+55000,Allopurinol-febuxostat sequential therapy dose-escalation,0.41149999999999998,FALSE
+55000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+55000,Allopurinol only dose-escalation,0.58850000000000002,TRUE
+60000,Allopurinol-febuxostat sequential therapy dose-escalation,0.48509999999999998,TRUE
+60000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+60000,Allopurinol only dose-escalation,0.51490000000000002,FALSE
+65000,Allopurinol-febuxostat sequential therapy dose-escalation,0.55110000000000003,TRUE
+65000,Febuxostat-allopurinol sequential therapy dose-escalation,0,FALSE
+65000,Allopurinol only dose-escalation,0.44890000000000002,FALSE
+70000,Allopurinol-febuxostat sequential therapy dose-escalation,0.6109,TRUE
+70000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0001,FALSE
+70000,Allopurinol only dose-escalation,0.38900000000000001,FALSE
+75000,Allopurinol-febuxostat sequential therapy dose-escalation,0.66579999999999995,TRUE
+75000,Febuxostat-allopurinol sequential therapy dose-escalation,0.00029999999999999997,FALSE
+75000,Allopurinol only dose-escalation,0.33389999999999997,FALSE
+80000,Allopurinol-febuxostat sequential therapy dose-escalation,0.70760000000000001,TRUE
+80000,Febuxostat-allopurinol sequential therapy dose-escalation,0.00059999999999999995,FALSE
+80000,Allopurinol only dose-escalation,0.2918,FALSE
+85000,Allopurinol-febuxostat sequential therapy dose-escalation,0.74360000000000004,TRUE
+85000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0011999999999999999,FALSE
+85000,Allopurinol only dose-escalation,0.25519999999999998,FALSE
+90000,Allopurinol-febuxostat sequential therapy dose-escalation,0.77480000000000004,TRUE
+90000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0023,FALSE
+90000,Allopurinol only dose-escalation,0.22289999999999999,FALSE
+95000,Allopurinol-febuxostat sequential therapy dose-escalation,0.7994,TRUE
+95000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0033,FALSE
+95000,Allopurinol only dose-escalation,0.1973,FALSE
+100000,Allopurinol-febuxostat sequential therapy dose-escalation,0.82110000000000005,TRUE
+100000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0050000000000000001,FALSE
+100000,Allopurinol only dose-escalation,0.1739,FALSE
+105000,Allopurinol-febuxostat sequential therapy dose-escalation,0.83709999999999996,TRUE
+105000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0073000000000000001,FALSE
+105000,Allopurinol only dose-escalation,0.15559999999999999,FALSE
+110000,Allopurinol-febuxostat sequential therapy dose-escalation,0.85040000000000004,TRUE
+110000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0104,FALSE
+110000,Allopurinol only dose-escalation,0.13919999999999999,FALSE
+115000,Allopurinol-febuxostat sequential therapy dose-escalation,0.8609,TRUE
+115000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0143,FALSE
+115000,Allopurinol only dose-escalation,0.12479999999999999,FALSE
+120000,Allopurinol-febuxostat sequential therapy dose-escalation,0.86939999999999995,TRUE
+120000,Febuxostat-allopurinol sequential therapy dose-escalation,0.017999999999999999,FALSE
+120000,Allopurinol only dose-escalation,0.11260000000000001,FALSE
+125000,Allopurinol-febuxostat sequential therapy dose-escalation,0.87409999999999999,TRUE
+125000,Febuxostat-allopurinol sequential therapy dose-escalation,0.023900000000000001,FALSE
+125000,Allopurinol only dose-escalation,0.10199999999999999,FALSE
+130000,Allopurinol-febuxostat sequential therapy dose-escalation,0.877,TRUE
+130000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0292,FALSE
+130000,Allopurinol only dose-escalation,0.093799999999999994,FALSE
+135000,Allopurinol-febuxostat sequential therapy dose-escalation,0.87690000000000001,TRUE
+135000,Febuxostat-allopurinol sequential therapy dose-escalation,0.036600000000000001,FALSE
+135000,Allopurinol only dose-escalation,0.086499999999999994,FALSE
+140000,Allopurinol-febuxostat sequential therapy dose-escalation,0.87660000000000005,TRUE
+140000,Febuxostat-allopurinol sequential therapy dose-escalation,0.043799999999999999,FALSE
+140000,Allopurinol only dose-escalation,0.079600000000000004,FALSE
+145000,Allopurinol-febuxostat sequential therapy dose-escalation,0.87539999999999996,TRUE
+145000,Febuxostat-allopurinol sequential therapy dose-escalation,0.050700000000000002,FALSE
+145000,Allopurinol only dose-escalation,0.073899999999999993,FALSE
+150000,Allopurinol-febuxostat sequential therapy dose-escalation,0.87209999999999999,TRUE
+150000,Febuxostat-allopurinol sequential therapy dose-escalation,0.0596,FALSE
+150000,Allopurinol only dose-escalation,0.0683,FALSE
