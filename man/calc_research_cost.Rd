@@ -12,7 +12,8 @@ calc_research_cost(
   c_delta = 0,
   q_delta = 0,
   trial = TRUE,
-  n_arms = 2
+  n_arms = 2,
+  charge_no_study = FALSE
 )
 }
 \arguments{
@@ -32,6 +33,9 @@ trial arms. Not used when \code{trial} is \code{FALSE}.}
 patient is assigned to an inferior arm.}
 
 \item{n_arms}{Number of trial arms.}
+
+\item{charge_no_study}{If \code{TRUE}, charges the fixed cost at a sample size of
+0, as in Jutkowitz et al. (2019).}
 }
 \value{
 Matrix with the cost of the study (million $), with one row per
@@ -47,6 +51,10 @@ For a trial, the cost is
 the absolute incremental net benefit between arms, which patients in the
 inferior arm forgo. For other designs it is
 \code{c_fixed + n_samp * c_per_patient}.
+
+A sample size of 0 means that no study is done, so it costs nothing and its
+ENBS is 0. Jutkowitz et al. (2019) charged the fixed cost at a sample size
+of 0; set \code{charge_no_study = TRUE} to reproduce the published results.
 }
 \section{Meaning of the sample size}{
 

@@ -117,6 +117,10 @@ calc_evsi_linear <- function(psa, v_wtp, v_params, v_n0, n_samp,
 #' inferior arm forgo. For other designs it is
 #' `c_fixed + n_samp * c_per_patient`.
 #'
+#' A sample size of 0 means that no study is done, so it costs nothing and its
+#' ENBS is 0. Jutkowitz et al. (2019) charged the fixed cost at a sample size
+#' of 0; set `charge_no_study = TRUE` to reproduce the published results.
+#'
 #' @inheritSection calc_evsi_linear Meaning of the sample size
 #'
 #' @inheritParams calc_evsi_linear
@@ -127,6 +131,8 @@ calc_evsi_linear <- function(psa, v_wtp, v_params, v_n0, n_samp,
 #' @param trial `TRUE` for a clinical trial, `FALSE` for a study in which no
 #'   patient is assigned to an inferior arm.
 #' @param n_arms Number of trial arms.
+#' @param charge_no_study If `TRUE`, charges the fixed cost at a sample size of
+#'   0, as in Jutkowitz et al. (2019).
 #'
 #' @return Matrix with the cost of the study (million $), with one row per
 #'   `n_samp` and one column per `v_wtp`.
@@ -136,7 +142,7 @@ calc_evsi_linear <- function(psa, v_wtp, v_params, v_n0, n_samp,
 #' @export
 calc_research_cost <- function(n_samp, v_wtp, c_fixed = 0, c_per_patient,
                                c_delta = 0, q_delta = 0, trial = TRUE,
-                               n_arms = 2) {
+                               n_arms = 2, charge_no_study = FALSE) {
   check_n_samp(n_samp)
   if (trial) {
     # WTP in million $ per QALY, to match the units of the costs
@@ -145,6 +151,9 @@ calc_research_cost <- function(n_samp, v_wtp, c_fixed = 0, c_per_patient,
       outer(n_samp, v_loss)
   } else {
     m_cost <- outer(c_fixed + n_samp * c_per_patient, rep(1, length(v_wtp)))
+  }
+  if (!charge_no_study) {
+    m_cost[n_samp == 0, ] <- 0
   }
   dimnames(m_cost) <- list(format_dim(n_samp), format_dim(v_wtp))
   m_cost

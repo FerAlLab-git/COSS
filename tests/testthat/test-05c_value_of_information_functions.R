@@ -81,8 +81,9 @@ test_that("research cost matches the baseline in every cost scenario", {
   for (design in v_names_design) for (scenario in names(v_cost_mult)) {
     m_cost_base <- l_base$tot_pop * l_base$evsi[[design]] -
       l_base$enbs[[design]][[scenario]]
-    expect_lt(max_diff(calc_design_cost(design, v_cost_mult[[scenario]]),
-                       m_cost_base), 1e-8)
+    m_cost <- calc_design_cost(design, v_cost_mult[[scenario]],
+                               charge_no_study = TRUE)
+    expect_lt(max_diff(m_cost, m_cost_base), 1e-8)
   }
 })
 
@@ -103,7 +104,8 @@ test_that("research cost matches a hand calculation", {
 
 test_that("ENBS is the population EVSI minus the cost, and matches baseline", {
   for (design in v_names_design) for (scenario in names(v_cost_mult)) {
-    m_cost <- calc_design_cost(design, v_cost_mult[[scenario]])
+    m_cost <- calc_design_cost(design, v_cost_mult[[scenario]],
+                               charge_no_study = TRUE)
     m_enbs <- calc_enbs(l_evsi[[design]], m_cost, n_pop)
     expect_equal(m_enbs + m_cost, l_evsi[[design]] * n_pop)
     expect_lt(max_diff(m_enbs, l_base$enbs[[design]][[scenario]]), 1e-8)
@@ -129,7 +131,8 @@ test_that("ENBS stops if the cost does not match the EVSI", {
 test_that("n* matches the baseline exactly in every cost scenario", {
   for (design in v_names_design) for (scenario in names(v_cost_mult)) {
     m_enbs <- calc_enbs(l_evsi[[design]],
-                        calc_design_cost(design, v_cost_mult[[scenario]]),
+                        calc_design_cost(design, v_cost_mult[[scenario]],
+                                         charge_no_study = TRUE),
                         n_pop)
     df_coss <- calc_coss(m_enbs)
     df_base <- df_nstar[df_nstar$design == design &
@@ -147,6 +150,34 @@ test_that("n* at $50,000 per QALY matches the paper", {
     df_coss$n_star[df_coss$wtp == 50000]
   })
   expect_identical(v_n_star, c(trial = 90, observational = 4280))
+})
+
+test_that("no study has an ENBS of 0, which changes only the listed n*", {
+  # Changes from the published results, listed in NEWS.md: WTP values at which
+  # n* was positive although every study had a negative ENBS
+  l_wtp_changed <- list(trial = list(base = c(4e4, seq(13e4, 15e4, 5e3)),
+                                     low  = c(4e4, seq(13e4, 145e3, 5e3)),
+                                     high = c(4e4, seq(13e4, 15e4, 5e3))),
+                        observational = list(base = numeric(0),
+                                             low  = numeric(0),
+                                             high = numeric(0)))
+  for (design in v_names_design) for (scenario in names(v_cost_mult)) {
+    m_enbs <- calc_enbs(l_evsi[[design]],
+                        calc_design_cost(design, v_cost_mult[[scenario]]),
+                        n_pop)
+    expect_true(all(m_enbs["0", ] == 0))
+    # ENBS changes only at a sample size of 0
+    expect_lt(max(abs(m_enbs[-1, ] -
+                        l_base$enbs[[design]][[scenario]][-1, ])), 1e-8)
+    df_coss <- calc_coss(m_enbs)
+    df_base <- df_nstar[df_nstar$design == design &
+                          df_nstar$cost_scenario == scenario, ]
+    v_changed <- df_coss$n_star != df_base$n_star
+    expect_identical(df_coss$wtp[v_changed], l_wtp_changed[[design]][[scenario]])
+    expect_true(all(df_coss$n_star[v_changed] == 0))
+    expect_true(all(df_coss$enbs >= 0))
+    expect_true(all((df_coss$enbs == 0) == (df_coss$n_star == 0)))
+  }
 })
 
 test_that("ties go to the smallest sample size, and bad input is an error", {
