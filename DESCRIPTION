@@ -1,0 +1,44 @@
+Type: Package
+Package: coss
+Title: Curve of Optimal Sample Size (COSS) from a Value of Information Analysis
+Version: 2.0.0
+Authors@R: c(
+    person("Eric", "Jutkowitz", role = "aut"),
+    person("Fernando", "Alarid-Escudero", , "falarid@stanford.edu",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0001-5076-1172")),
+    person("Karen M.", "Kuntz", role = "aut"),
+    person("Hawre", "Jalal", role = "aut",
+           comment = c(ORCID = "0000-0002-8224-6834"))
+  )
+Description: Computes the curve of optimal sample size (COSS), which shows the
+    sample size that maximizes the expected net benefit of sampling (ENBS) of
+    a study over a range of willingness-to-pay thresholds. The expected value
+    of sample information (EVSI) is estimated from a probabilistic sensitivity
+    analysis with a linear regression metamodel and the Gaussian approximation
+    of Jalal and Alarid-Escudero (2018) <doi:10.1177/0272989X17715627>.
+    Includes the data and scripts that reproduce the gout example of Jutkowitz
+    et al. (2019) <doi:10.1007/s40273-019-00770-z>.
+License: MIT + file LICENSE
+URL: https://github.com/FerAlLab-git/COSS
+BugReports: https://github.com/FerAlLab-git/COSS/issues
+Depends:
+    R (>= 4.2.0)
+Imports:
+    dampack (>= 1.1.0.9000),
+    ggplot2 (>= 3.5.0),
+    grid,
+    scales
+Suggests:
+    devtools,
+    testthat (>= 3.0.0)
+Remotes:
+    DARTH-git/dampack@a509dcb0a37d5f8ee1eda3552c8da106bb77a924
+Config/testthat/edition: 3
+Config/testthat/parallel: true
+Encoding: UTF-8
+Language: en-US
+LazyData: true
+LazyDataCompression: xz
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
