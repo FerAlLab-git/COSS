@@ -1,0 +1,1 @@
+Copies of `PharmacoEconomics_2019/expected_results/`: results of the original code, tag `v1.0.0-paper`. Do not edit them. If a result changes on purpose, change the test and record the old and new values in `NEWS.md`.
