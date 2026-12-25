@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below and this software."
+title: "coss: Curve of Optimal Sample Size from a Value of Information Analysis"
+version: 2.0.0
+# TODO: add date-released and the Zenodo DOI when version 2.0.0 is released
+license: MIT
+repository-code: "https://github.com/FerAlLab-git/COSS"
+# TODO: ORCIDs of Jutkowitz and Kuntz, and affiliations of the coauthors,
+# pending confirmation
+authors:
+  - family-names: Jutkowitz
+    given-names: Eric
+  - family-names: Alarid-Escudero
+    given-names: Fernando
+    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-5076-1172"
+  - family-names: Kuntz
+    given-names: "Karen M."
+  - family-names: Jalal
+    given-names: Hawre
+    orcid: "https://orcid.org/0000-0002-8224-6834"
+keywords:
+  - value of information
+  - optimal sample size
+  - expected net benefit of sampling
+  - EVSI
+  - EVPPI
+  - decision analysis
+  - R
+preferred-citation:
+  type: article
+  title: "The Curve of Optimal Sample Size (COSS): A Graphical Representation of the Optimal Sample Size from a Value of Information Analysis"
+  authors:
+    - family-names: Jutkowitz
+      given-names: Eric
+    - family-names: Alarid-Escudero
+      given-names: Fernando
+    - family-names: Kuntz
+      given-names: "Karen M."
+    - family-names: Jalal
+      given-names: Hawre
+  journal: "PharmacoEconomics"
+  year: 2019
+  volume: 37
+  issue: 7
+  start: 871
+  end: 877
+  doi: 10.1007/s40273-019-00770-z
