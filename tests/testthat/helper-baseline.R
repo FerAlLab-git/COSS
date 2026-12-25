@@ -1,7 +1,7 @@
 # Baseline: results of the original code (see fixtures/README.md)
 l_base   <- readRDS(test_path("fixtures", "evsi_enbs_full_grid.rds"))
-df_nstar <- read.csv(test_path("fixtures", "nstar_enbs.csv"))
-df_evppi_base <- read.csv(test_path("fixtures", "evppi.csv"))
+df_nstar <- utils::read.csv(test_path("fixtures", "nstar_enbs.csv"))
+df_evppi_base <- utils::read.csv(test_path("fixtures", "evppi.csv"))
 
 v_names_design <- names(l_params_voi$l_designs)
 v_wtp <- l_params_voi$v_wtp
