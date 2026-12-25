@@ -8,7 +8,8 @@ plot_evppi(df_evppi, d_rate, n_years, txtsize = 16)
 }
 \arguments{
 \item{df_evppi}{Data frame with columns \code{wtp} ($ per QALY), \code{evppi}
-(population EVPPI, million $) and \code{design} (label of the study design).}
+(population EVPPI, million $) and \code{design} (label of the study design; a
+factor sets the order of colors and markers).}
 
 \item{d_rate, n_years}{Annual discount rate and decision lifetime (years)
 used to compute the population, shown on the plot.}

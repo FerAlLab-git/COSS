@@ -24,13 +24,20 @@ n_pop <- calc_total_pop(n_prev  = l_params_voi$n_prev,
                         n_incid = l_params_voi$n_incid,
                         n_years = n_years, d_rate = d_rate)
 
+# Labels in the order of the published legends, which sets colors and markers
+v_labels_design <- c(l_designs$observational$label, l_designs$trial$label)
+
 save_fig <- function(plot, name, ...) {
   ggsave(file.path("figs", name), plot, width = 15, height = 11, dpi = 300, ...)
 }
 
 #### eFigure 1: CEAC and CEAF ####
 df_ceac <- dampack::ceac(psa, v_wtp)
-gg_ceaf <- plot(df_ceac, n_x_ticks = 12, txtsize = 16) +
+# Strategies in the order of the published legend, which sets the colors
+df_ceac$Strategy <- factor(as.character(df_ceac$Strategy),
+                           levels = psa$strategies[c(3, 1, 2)])
+df_ceac <- df_ceac[order(df_ceac$WTP, df_ceac$Strategy), ]
+gg_ceaf <- plot(df_ceac, n_x_ticks = 12, txtsize = 16, col = "full") +
   guides(color = guide_legend(ncol = 1)) +
   theme(legend.position = "bottom")
 save_fig(gg_ceaf, "eFig1_CEAF.jpg")
@@ -50,6 +57,7 @@ l_evppi <- lapply(l_designs, function(l_design) {
   data.frame(wtp = df$WTP, evppi = df$EVPPI, design = l_design$label)
 })
 df_evppi <- do.call(rbind, unname(l_evppi))
+df_evppi$design <- factor(df_evppi$design, levels = v_labels_design)
 save_fig(plot_evppi(df_evppi, d_rate, n_years), "eFig3_popEVPPI.jpg")
 
 #### EVSI, once per study design ####
@@ -80,6 +88,7 @@ df_coss <- do.call(rbind, lapply(seq_along(l_enbs), function(i) {
   data.frame(design = l_designs[[df_scenarios$design[i]]]$label,
              cost = df_scenarios$cost[i], calc_coss(l_enbs[[i]]))
 }))
+df_coss$design <- factor(df_coss$design, levels = v_labels_design)
 df_coss_base <- df_coss[df_coss$cost == "base", ]
 
 #### Figure 1 and eFigure 4: COSS, and ENBS at n* ####

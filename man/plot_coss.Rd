@@ -14,7 +14,8 @@ plot_coss_cost(df_coss, d_rate, n_years, txtsize = 16)
 }
 \arguments{
 \item{df_coss}{Data frame with the columns of \code{\link[=calc_coss]{calc_coss()}}, plus \code{design}
-(label of the study design) or, for \code{plot_coss_cost()}, \code{cost} (an ordered
+(label of the study design; a factor sets the order of colors and markers)
+or, for \code{plot_coss_cost()}, \code{cost} (an ordered
 factor with the low, base-case and high cost scenarios).}
 
 \item{d_rate, n_years}{Annual discount rate and decision lifetime (years)

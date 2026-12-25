@@ -1,7 +1,8 @@
 #' Plot population EVPPI by study design
 #'
 #' @param df_evppi Data frame with columns `wtp` ($ per QALY), `evppi`
-#'   (population EVPPI, million $) and `design` (label of the study design).
+#'   (population EVPPI, million $) and `design` (label of the study design; a
+#'   factor sets the order of colors and markers).
 #' @param d_rate,n_years Annual discount rate and decision lifetime (years)
 #'   used to compute the population, shown on the plot.
 #' @param txtsize Base text size.
@@ -12,11 +13,17 @@
 #' plot_evppi(df_evppi, d_rate = 0.03, n_years = 5)
 #' @export
 plot_evppi <- function(df_evppi, d_rate, n_years, txtsize = 16) {
+  n_designs <- length(unique(df_evppi$design))
   ggplot(df_evppi, aes(x = .data$wtp / 1000, y = .data$evppi,
                        color = .data$design, shape = .data$design)) +
     annotate_voi(d_rate, n_years, x = 0.05, txtsize = txtsize) +
     ggplot2::geom_point() +
     ggplot2::geom_line() +
+    # Colors and open markers of the published figure, made before R 4.0.0
+    ggplot2::scale_color_manual(
+      values = unname(grDevices::palette.colors(n_designs, "R3"))
+    ) +
+    ggplot2::scale_shape_manual(values = seq_len(n_designs)) +
     ggplot2::scale_x_continuous(breaks = pretty_breaks(12)) +
     ggplot2::scale_y_continuous(breaks = pretty_breaks(6),
                                 labels = scales::comma) +
@@ -38,7 +45,8 @@ plot_evppi <- function(df_evppi, d_rate, n_years, txtsize = 16) {
 #' @inheritSection calc_evsi_linear Meaning of the sample size
 #'
 #' @param df_coss Data frame with the columns of [calc_coss()], plus `design`
-#'   (label of the study design) or, for `plot_coss_cost()`, `cost` (an ordered
+#'   (label of the study design; a factor sets the order of colors and markers)
+#'   or, for `plot_coss_cost()`, `cost` (an ordered
 #'   factor with the low, base-case and high cost scenarios).
 #' @inheritParams plot_evppi
 #'

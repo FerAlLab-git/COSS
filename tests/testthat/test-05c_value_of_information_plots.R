@@ -30,3 +30,21 @@ test_that("plot_evppi shows population EVPPI and the assumptions", {
   expect_equal(ggplot2::layer_data(p, 2)$y, c(160, 500))
   expect_match(p$layers[[1]]$geom_params$grob$label, "0.03\n.*5 years")
 })
+
+test_that("designs keep the published colors and markers", {
+  # The first factor level is a red circle in Figure 1 and eFigure 4, and a
+  # black open circle in eFigure 3, whatever the alphabetical order
+  df_coss$design <- factor(df_coss$design, levels = c("Trial", "Observational"))
+  v_hue <- scales::hue_pal(l = 50)(2)
+  for (p in list(plot_coss(df_coss, 0.03, 5), plot_coss_enbs(df_coss))) {
+    df_layer <- ggplot2::layer_data(p, length(p$layers) - 1)
+    expect_equal(unique(df_layer$colour[df_layer$group == 1]), v_hue[1])
+    expect_true(any(df_layer$y[df_layer$group == 1] == 130))
+  }
+  df_evppi <- data.frame(wtp = 5e4, evppi = c(160, 25),
+                         design = factor(c("Trial", "Observational"),
+                                         levels = c("Trial", "Observational")))
+  df_layer <- ggplot2::layer_data(plot_evppi(df_evppi, 0.03, 5), 2)
+  expect_equal(df_layer$colour, c("#000000", "#FF0000"))
+  expect_equal(df_layer$shape, 1:2)
+})
