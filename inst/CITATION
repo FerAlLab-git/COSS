@@ -1,0 +1,16 @@
+bibentry(
+  bibtype = "Article",
+  title = paste("The Curve of Optimal Sample Size (COSS): A Graphical",
+                "Representation of the Optimal Sample Size from a Value of",
+                "Information Analysis"),
+  author = c(person("Eric", "Jutkowitz"),
+             person("Fernando", "Alarid-Escudero"),
+             person("Karen M.", "Kuntz"),
+             person("Hawre", "Jalal")),
+  journal = "PharmacoEconomics",
+  year = "2019",
+  volume = "37",
+  number = "7",
+  pages = "871--877",
+  doi = "10.1007/s40273-019-00770-z"
+)
