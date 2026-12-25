@@ -45,6 +45,7 @@ save_fig(gg_ceaf, "eFig1_CEAF.jpg")
 #### eFigure 2: population EVPI ####
 df_evpi <- dampack::calc_evpi(psa, v_wtp, pop = n_pop)
 gg_evpi <- plot(df_evpi, txtsize = 16) +
+  ylab("Population EVPI (Million $)") +
   annotate_voi(d_rate, n_years, x = 0.05)
 save_fig(gg_evpi, "eFig2_popEVPI.jpg")
 
