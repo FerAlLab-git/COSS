@@ -1,0 +1,121 @@
+"design","cost","wtp","n_star","enbs"
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",5000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",10000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",15000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",20000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",25000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",30000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",35000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",40000,35,-3.77484398571597
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",45000,70,38.472459046768
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",50000,100,140.91546067665
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",55000,125,314.991860834894
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",60000,140,469.06945235924
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",65000,145,338.477331816903
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",70000,145,244.897458979659
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",75000,140,178.172038416365
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",80000,135,130.026930613105
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",85000,125,94.5557685202456
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",90000,115,68.8457581623904
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",95000,105,49.8663918398198
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",1e+05,95,35.6484499188248
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",105000,85,24.9981772320605
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",110000,80,16.8050154672194
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",115000,75,10.5079318623103
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",120000,75,5.70637860938579
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",125000,70,2.18117218230747
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",130000,75,-0.266551316139587
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",135000,75,-1.93128458649748
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",140000,100,-2.84669352473242
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",145000,120,-2.11106818654618
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","low",150000,145,0.539259883081318
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",5000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",10000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",15000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",20000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",25000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",30000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",35000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",40000,30,-4.03817733428893
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",45000,60,37.9178451105289
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",50000,90,140.101206610605
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",55000,115,313.976987818812
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",60000,130,467.947073278315
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",65000,135,337.302530302398
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",70000,135,243.733237452099
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",75000,130,177.016126262836
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",80000,125,128.938252304772
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",85000,115,93.5551332469955
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",90000,105,67.9147523622362
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",95000,100,49.0070814651628
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",1e+05,90,34.86662447416
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",105000,80,24.2907475760432
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",110000,75,16.1340498242967
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",115000,70,9.89706814061619
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",120000,70,5.09198600960865
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",125000,65,1.59868572398776
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",130000,65,-0.859343086122447
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",135000,65,-2.51497113602585
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",140000,75,-3.55729557199189
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",145000,105,-3.06561258413445
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","base",150000,135,-0.651319010040257
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",5000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",10000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",15000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",20000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",25000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",30000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",35000,0,-8.740032
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",40000,30,-4.29131733428893
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",45000,60,37.4115651105289
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",50000,85,139.356130848698
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",55000,105,313.036080121313
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",60000,120,466.908527152343
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",65000,125,336.208741646866
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",70000,125,242.646793138442
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",75000,125,175.936009804033
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",80000,120,127.911530684747
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",85000,110,92.610133415491
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",90000,100,67.0466410543548
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",95000,95,48.1976515185781
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",1e+05,85,34.1335984793029
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",105000,75,23.6256261063617
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",110000,70,15.5209317285642
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",115000,65,9.31949925264918
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",120000,60,4.5296446979652
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",125000,60,1.06410203776549
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",130000,60,-1.38423397619324
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",135000,60,-3.05901346702721
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",140000,70,-4.16158450250558
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",145000,100,-3.92272208730761
+"Study Design 1: Randomized trial allopurinol dose-escalation vs placebo","high",150000,130,-1.77675107268295
+"Study Design 2: Observational study evaluating health utilities","base",5000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",10000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",15000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",20000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",25000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",30000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",35000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",40000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",45000,1550,1.02940788949631
+"Study Design 2: Observational study evaluating health utilities","base",50000,4280,20.7913250499649
+"Study Design 2: Observational study evaluating health utilities","base",55000,6625,103.19261524539
+"Study Design 2: Observational study evaluating health utilities","base",60000,7480,206.180672460458
+"Study Design 2: Observational study evaluating health utilities","base",65000,6685,79.7128136348518
+"Study Design 2: Observational study evaluating health utilities","base",70000,5025,25.5507317400389
+"Study Design 2: Observational study evaluating health utilities","base",75000,3280,6.39613139731014
+"Study Design 2: Observational study evaluating health utilities","base",80000,1885,1.03138671968144
+"Study Design 2: Observational study evaluating health utilities","base",85000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",90000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",95000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",1e+05,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",105000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",110000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",115000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",120000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",125000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",130000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",135000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",140000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",145000,0,-0.05
+"Study Design 2: Observational study evaluating health utilities","base",150000,0,-0.05
